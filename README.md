@@ -1,6 +1,8 @@
-# Correct — Gizlilik Politikası / Privacy Policy
+# Correct – Gizlilik Politikası ve Destek
 
-App Store için gizlilik politikası sayfası. GitHub Pages ile yayınlanır:
-Settings → Pages → Source: `main` / root.
+Correct iOS uygulamasının gizlilik politikası, KVKK aydınlatma metni ve destek sayfası — Türkçe ve İngilizce (tarayıcı diline göre açılır; #tr, #en).
 
-Yayın adresi: `https://<kullanıcı-adı>.github.io/cgizlilik/`
+- Gizlilik (Privacy Policy URL): https://esratht.github.io/cgizlilik/
+- Destek (Support URL): https://esratht.github.io/cgizlilik/destek.html
+
+Uygulama kaynağı: `esratht/correct`.
